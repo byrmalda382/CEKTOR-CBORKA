@@ -4,16 +4,18 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-05T23:57:59Z",
- "file_count": 6729,
- "total_size": 528514429,
+ "generated": "2026-12-06T10:17:16Z",
+ "file_count": 6741,
+ "total_size": 534560234,
  "dirs": [
   "mods",
   "resourcepacks",
+  "shaderpacks",
   "tacz",
   "config",
   "data",
-  "defaultconfigs"
+  "defaultconfigs",
+  "coremods"
  ],
  "files": [
   {
@@ -3810,6 +3812,66 @@
    "path": "resourcepacks/XP-like HUD (Rounded).zip",
    "size": 5636628,
    "sha256": "6f3ab4e452843fe488a5c97c7d7690fbd1ac59473ce74b97fe511fc338504dde"
+  },
+  {
+   "path": "shaderpacks/BSL_v10.1.8.zip",
+   "size": 1134153,
+   "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5"
+  },
+  {
+   "path": "shaderpacks/BSL_v10.1.8.zip.txt",
+   "size": 160,
+   "sha256": "4f1ee33c91b3188081d5d561103b29d8f94eaa0573532bf68a4ff04c5f37f4cb"
+  },
+  {
+   "path": "shaderpacks/Body Camera Shader - V1.6.2.zip",
+   "size": 494419,
+   "sha256": "adf739fa2881030f600fbad7e031c9dbca487a93c4ca4226ee489f92188a127a"
+  },
+  {
+   "path": "shaderpacks/Body Camera Shader - V1.6.2.zip.txt",
+   "size": 132,
+   "sha256": "ef4134969a89249a29316bca9f4412923dea9de13f5cd873b2a0c01f0742752e"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
+   "size": 553397,
+   "sha256": "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt",
+   "size": 203,
+   "sha256": "b4e7f472499da84e7f75d69b391d524ea7be6b7fd4f7f6a4c1f894d07594a4ec"
+  },
+  {
+   "path": "shaderpacks/body-camera-shader.pw.toml",
+   "size": 1490,
+   "sha256": "96181ce447ea8718ea72cf1452bc327d9fd5d08e1db44206d849e59fc4f0760b"
+  },
+  {
+   "path": "shaderpacks/bsl-shaders.pw.toml",
+   "size": 1588,
+   "sha256": "accfd86c5569cb6d1bfde78a100fed93e4950fda8be73cc445fe05e492124a2e"
+  },
+  {
+   "path": "shaderpacks/complementary-reimagined.pw.toml",
+   "size": 1649,
+   "sha256": "7d13a6a314dcc04bd66c2a8330b986f56730268c56d3148a536a85de83cbf4f5"
+  },
+  {
+   "path": "shaderpacks/photon-shader.pw.toml",
+   "size": 1048,
+   "sha256": "2419764d192b821158da18c6044c3563963dfcccab0624a8603f5602a68922d8"
+  },
+  {
+   "path": "shaderpacks/photon_v1.4.zip",
+   "size": 3857333,
+   "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd"
+  },
+  {
+   "path": "shaderpacks/photon_v1.4.zip.txt",
+   "size": 233,
+   "sha256": "2ef5da13c3cb7c92fcc8e31ac0914a305e97253718be10dbcdf902499957fb74"
   },
   {
    "path": "tacz/.export-state.json",
