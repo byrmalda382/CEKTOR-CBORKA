@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-06T11:58:28Z",
- "file_count": 3468,
- "total_size": 413343260,
+ "generated": "2026-12-06T12:01:05Z",
+ "file_count": 3465,
+ "total_size": 412804897,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -407,11 +407,6 @@
    "path": "config/oculus.properties",
    "size": 288,
    "sha256": "6e3704215ecd3f7a2e54153ef3ff181fb9b7068b0399bfbcdde5e8915199daee"
-  },
-  {
-   "path": "config/ok_zoomer/config.json5",
-   "size": 7436,
-   "sha256": "77ad8c63a215bfec82bb2402d808fa02086ce7b9a500a7fb2fe2792dc68d5e67"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -3209,11 +3204,6 @@
    "sha256": "396953047af7491aec6efd0955de31e4d67ec08eab368801ceee4af5fbcdfd00"
   },
   {
-   "path": "mods/.index/ok-zoomer.pw.toml",
-   "size": 659,
-   "sha256": "5078d098afe5fc030a8a89fc72272ff2219640a10c6d8c047cfd90680824267b"
-  },
-  {
    "path": "mods/.index/particle-core.pw.toml",
    "size": 774,
    "sha256": "fd679090822db588c94e9ed6dd69825bb6e14fb81a0a65b4c41bc9be884da026"
@@ -3587,11 +3577,6 @@
    "path": "mods/oculus-mc1.20.1-1.8.0.jar",
    "size": 2851119,
    "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
-  },
-  {
-   "path": "mods/ok_zoomer-forge-5.4.0-beta.9.jar",
-   "size": 530268,
-   "sha256": "b07bfb5673832577789b6c2ab160b5d80e0ef73ef229717ebbcea174fbdc36a7"
   },
   {
    "path": "mods/particle_core-0.3.3+1.20.1+forge.jar",
