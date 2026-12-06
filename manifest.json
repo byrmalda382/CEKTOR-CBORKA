@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-06T11:27:58Z",
- "file_count": 3470,
- "total_size": 459686279,
+ "generated": "2026-12-06T11:53:01Z",
+ "file_count": 3468,
+ "total_size": 413343260,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3324,11 +3324,6 @@
    "sha256": "3e3da4845c0a857b5c05ed10f28f128e9599a13bd500e04aaa6892927e693a25"
   },
   {
-   "path": "mods/.index/tacz-sound-overhaul.pw.toml",
-   "size": 511,
-   "sha256": "b7cbde5ec520b93cda6cf865d90402326fd4db7054f0359678f75e336a1f5435"
-  },
-  {
    "path": "mods/.index/tacz-suppressing.pw.toml",
    "size": 616,
    "sha256": "ad2263f96d63e90e2db306766c8b902f4e791bb322e66d90d9e6249675cdd3c1"
@@ -3709,11 +3704,6 @@
    "sha256": "7a8e0449f1a05224a04bbdef58860272d0602004206181d9198fe100d60696c1"
   },
   {
-   "path": "mods/taczsoundoverhaul 0.2.jar",
-   "size": 46342586,
-   "sha256": "8f115e14fa68aa31a934c129e7a025cad329d176cc32e9a4728d3a208094594e"
-  },
-  {
    "path": "mods/tacztf-forge-1.20.1-1.0.0.jar",
    "size": 75995,
    "sha256": "474c480d364434e35e4b8cae0889f49748c154caef4241498a7ac244dae44bc0"
@@ -3735,8 +3725,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1554848,
-   "sha256": "4a6b144cda9429ea4696280dbbc156bfc10c0235507f6f02e1592b7343e53b6a"
+   "size": 1554926,
+   "sha256": "3fca593887acb353218e720ecfcc346a4502d90f8f49e3a3a4d950ef5f1d83c4"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
