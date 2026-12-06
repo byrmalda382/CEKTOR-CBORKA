@@ -1,0 +1,12 @@
+{
+  "freeAim": true,
+  "recenter": true,
+  "flashlightFringe": false,
+  "vanillaFreeAim": false,
+  "showAimDot": true,
+  "flashlightWithLaser": false,
+  "muzzleLight": false,
+  "lightMode": "OFF",
+  "screenReach": 0.86,
+  "fringeStrength": 0.35
+}

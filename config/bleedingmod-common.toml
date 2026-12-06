@@ -1,0 +1,6 @@
+#Шанс наложения кровотечения при получении урона (0.1 = 10%)
+#Range: 0.0 ~ 1.0
+bleedingChance = 0.1
+#Список предметов (Resource Locations)
+items = ["minecraft:iron_ingot"]
+

@@ -1,0 +1,25 @@
+filename = 'tacztf-forge-1.20.1-1.0.0.jar'
+name = 'TaCZ Tracers and Flash'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tacztf-forge-1.20.1-1.0.0.jar'
+
+[download]
+hash = '07962d9b580947e04575e8bfe540d705ea2be73d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9484213
+project-id = 1785447
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1775589'
+type = 'REQUIRED'

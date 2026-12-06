@@ -1,0 +1,17 @@
+# Это зеркало содержимого сборки. Файлы должны лежать байт-в-байт,
+# поэтому никаких преобразований переводов строк.
+* -text
+
+# Манифест и документация — обычный текст.
+/manifest.json text eol=lf
+/README.md     text eol=lf
+
+# Бинарники — не пытаться показывать diff/сливать.
+*.jar  binary
+*.zip  binary
+*.tacz binary
+*.png  binary
+*.ogg  binary
+*.nbt  binary
+*.dat  binary
+*.cache binary

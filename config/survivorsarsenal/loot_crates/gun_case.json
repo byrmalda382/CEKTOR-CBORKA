@@ -1,0 +1,213 @@
+{
+  "id": "gun_case",
+  "display_name": "Gun Case",
+  "description": "Example loot profile. Duplicate/copy this preset and adjust pools, weights, chances, behavior and linked kits for your own pack.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": true,
+    "spawn_chance": 0.46,
+    "lockpick": true
+  },
+  "empty": {
+    "enabled": true,
+    "spawn_chance": 0.12
+  },
+  "open_pass": {
+    "enabled": false,
+    "amount": 1,
+    "consume": true,
+    "bypass_lock": true,
+    "bypass_search": true,
+    "items": [],
+    "tags": []
+  },
+  "respawn": {
+    "enabled": false,
+    "time_ticks": 24000,
+    "only_if_empty": true,
+    "clear_before_respawn": true
+  },
+  "per_player": true,
+  "allow_duplicates": false,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "long_guns_only",
+      "rolls": {
+        "min": 0,
+        "max": 2
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "weight": 5,
+          "chance": 0.24,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{GunCurrentAmmoCount:0,GunFireMode:\"AUTO\",GunId:\"tacz:m4a1\",HasBulletInBarrel:0b}",
+          "with": [
+            {
+              "item": "tacz:ammo",
+              "weight": 1,
+              "chance": 1,
+              "count": {
+                "min": 6,
+                "max": 18
+              },
+              "nbt": "{AmmoId:\"tacz:556x45\"}"
+            }
+          ]
+        },
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "weight": 5,
+          "chance": 0.24,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{GunCurrentAmmoCount:0,GunFireMode:\"AUTO\",GunId:\"tacz:ak47\",HasBulletInBarrel:0b}",
+          "with": [
+            {
+              "item": "tacz:ammo",
+              "weight": 1,
+              "chance": 1,
+              "count": {
+                "min": 6,
+                "max": 18
+              },
+              "nbt": "{AmmoId:\"tacz:762x39\"}"
+            }
+          ]
+        },
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "weight": 3,
+          "chance": 0.16,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{GunCurrentAmmoCount:0,GunFireMode:\"SEMI\",GunId:\"tacz:hk_g3\",HasBulletInBarrel:0b}",
+          "with": [
+            {
+              "item": "tacz:ammo",
+              "weight": 1,
+              "chance": 1,
+              "count": {
+                "min": 4,
+                "max": 12
+              },
+              "nbt": "{AmmoId:\"tacz:308\"}"
+            }
+          ]
+        },
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "weight": 4,
+          "chance": 0.18,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{GunCurrentAmmoCount:0,GunFireMode:\"SEMI\",GunId:\"tacz:m870\",HasBulletInBarrel:0b}",
+          "with": [
+            {
+              "item": "tacz:ammo",
+              "weight": 1,
+              "chance": 1,
+              "count": {
+                "min": 3,
+                "max": 10
+              },
+              "nbt": "{AmmoId:\"tacz:12g\"}"
+            }
+          ]
+        },
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "weight": 2,
+          "chance": 0.1,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{GunCurrentAmmoCount:0,GunFireMode:\"SEMI\",GunId:\"tacz:db_long\",HasBulletInBarrel:0b}",
+          "with": [
+            {
+              "item": "tacz:ammo",
+              "weight": 1,
+              "chance": 1,
+              "count": {
+                "min": 2,
+                "max": 6
+              },
+              "nbt": "{AmmoId:\"tacz:12g\"}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "long_gun_ammo",
+      "rolls": {
+        "min": 0,
+        "max": 2
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "tacz:ammo",
+          "weight": 6,
+          "chance": 0.42,
+          "count": {
+            "min": 4,
+            "max": 18
+          },
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 6,
+          "chance": 0.38,
+          "count": {
+            "min": 4,
+            "max": 16
+          },
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 4,
+          "chance": 0.26,
+          "count": {
+            "min": 3,
+            "max": 12
+          },
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 5,
+          "chance": 0.32,
+          "count": {
+            "min": 2,
+            "max": 10
+          },
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        }
+      ]
+    }
+  ]
+}

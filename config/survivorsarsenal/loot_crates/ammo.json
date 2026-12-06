@@ -1,0 +1,258 @@
+{
+  "id": "ammo",
+  "display_name": "Ammo",
+  "description": "Example: TACZ ammo variants stored through NBT, rarity pools, weighted picks and quantity ranges.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": true,
+    "spawn_chance": 0.34,
+    "lockpick": true
+  },
+  "empty": {
+    "enabled": true,
+    "spawn_chance": 0.1
+  },
+  "open_pass": {
+    "enabled": false,
+    "amount": 1,
+    "consume": true,
+    "bypass_lock": true,
+    "bypass_search": true,
+    "items": [],
+    "tags": []
+  },
+  "respawn": {
+    "enabled": false,
+    "time_ticks": 24000,
+    "only_if_empty": true,
+    "clear_before_respawn": true
+  },
+  "per_player": true,
+  "allow_duplicates": true,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "common_ammo",
+      "rolls": {
+        "min": 1,
+        "max": 3
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "tacz:ammo",
+          "weight": 10,
+          "chance": 0.86,
+          "count": {
+            "min": 4,
+            "max": 16
+          },
+          "nbt": "{AmmoId:\"tacz:9mm\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 9,
+          "chance": 0.78,
+          "count": {
+            "min": 4,
+            "max": 14
+          },
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 8,
+          "chance": 0.68,
+          "count": {
+            "min": 4,
+            "max": 18
+          },
+          "nbt": "{AmmoId:\"tacz:556x45\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 7,
+          "chance": 0.62,
+          "count": {
+            "min": 4,
+            "max": 16
+          },
+          "nbt": "{AmmoId:\"tacz:762x39\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 6,
+          "chance": 0.52,
+          "count": {
+            "min": 3,
+            "max": 14
+          },
+          "nbt": "{AmmoId:\"tacz:545x39\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 5,
+          "chance": 0.44,
+          "count": {
+            "min": 2,
+            "max": 10
+          },
+          "nbt": "{AmmoId:\"tacz:12g\"}"
+        },
+        {
+          "matches": [
+            "#sa_decor:ammo",
+            "sa_combat:tactical_bolt",
+            "sa_combat:improvised_bolt",
+            "minecraft:arrow",
+            "minecraft:gunpowder"
+          ],
+          "weight": 4,
+          "chance": 0.42,
+          "count": {
+            "min": 2,
+            "max": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "uncommon_ammo",
+      "rolls": {
+        "min": 0,
+        "max": 2
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "tacz:ammo",
+          "weight": 5,
+          "chance": 0.38,
+          "count": {
+            "min": 2,
+            "max": 10
+          },
+          "nbt": "{AmmoId:\"tacz:308\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 4,
+          "chance": 0.34,
+          "count": {
+            "min": 2,
+            "max": 9
+          },
+          "nbt": "{AmmoId:\"tacz:762x54\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 4,
+          "chance": 0.3,
+          "count": {
+            "min": 2,
+            "max": 8
+          },
+          "nbt": "{AmmoId:\"tacz:357mag\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 3,
+          "chance": 0.24,
+          "count": {
+            "min": 2,
+            "max": 8
+          },
+          "nbt": "{AmmoId:\"tacz:46x30\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 3,
+          "chance": 0.24,
+          "count": {
+            "min": 2,
+            "max": 8
+          },
+          "nbt": "{AmmoId:\"tacz:57x28\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 2,
+          "chance": 0.14,
+          "count": {
+            "min": 1,
+            "max": 5
+          },
+          "nbt": "{AmmoId:\"tacz:50ae\"}"
+        }
+      ]
+    },
+    {
+      "id": "rare_ammo",
+      "rolls": {
+        "min": 0,
+        "max": 1
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "tacz:ammo",
+          "weight": 2,
+          "chance": 0.08,
+          "count": {
+            "min": 1,
+            "max": 3
+          },
+          "nbt": "{AmmoId:\"tacz:50bmg\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 2,
+          "chance": 0.14,
+          "count": {
+            "min": 1,
+            "max": 5
+          },
+          "nbt": "{AmmoId:\"tacz:338\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 1,
+          "chance": 0.05,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{AmmoId:\"tacz:40mm\"}"
+        },
+        {
+          "item": "tacz:ammo",
+          "weight": 1,
+          "chance": 0.035,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{AmmoId:\"tacz:rpg_rocket\"}"
+        },
+        {
+          "item": "tacz:ammo_box",
+          "weight": 2,
+          "chance": 0.12,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{Level:0}"
+        }
+      ]
+    }
+  ]
+}

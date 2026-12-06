@@ -1,0 +1,21 @@
+filename = 'AsyncParticles-20.1.4.8+1.20.1.jar'
+name = 'AsyncParticles'
+side = 'client'
+x-prismlauncher-loaders = [ 'forge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '20.1.4.8'
+
+[download]
+hash = '0d6ac9e5bc2471f95f2dd16b03b02203c2f3188f7af6d2dd8858aa0b50833d134230f3858c3675cf0ab7e75bf6f2f6dca9ebd98910fbf90cb7018115c761c226'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/c3onkd5k/versions/DtGEOczq/AsyncParticles-20.1.4.8%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'c3onkd5k'
+version = 'DtGEOczq'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'

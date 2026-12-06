@@ -1,0 +1,82 @@
+{
+  "enabled": false,
+  "deviceGuid": "",
+  "deviceName": "",
+  "roll": {
+    "axis": 0,
+    "reverse": false
+  },
+  "pitch": {
+    "axis": 1,
+    "reverse": false
+  },
+  "throttle": {
+    "axis": 2,
+    "reverse": false
+  },
+  "yaw": {
+    "axis": 3,
+    "reverse": false
+  },
+  "arm": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "thermal": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "camera": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "selfDestruct": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "targetLock": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "mavic": true,
+  "gimbalUp": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "gimbalDown": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "zoomIn": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "zoomOut": {
+    "source": "NONE",
+    "index": 0,
+    "reverse": false,
+    "mode": "SWITCH"
+  },
+  "deadband": 0.0,
+  "gamepad": false,
+  "calibration": [],
+  "cameraTilt": {
+    "fpv": 30.0
+  }
+}

@@ -1,0 +1,106 @@
+
+[general]
+	#Bodycam enabled on startup (also changes with B key)
+	enabled = true
+	#REC / clock / battery HUD
+	hud = true
+	#Scanlines (disable if FPS drops)
+	scanlines = true
+	#Fisheye lens shader
+	lensShader = true
+
+[guns]
+	#Gun mod (TaCZ etc.) compatibility mode when holding a gun: lens shader off, right-hand gesture off, crosshair drift off
+	compat = true
+	#TEST: if true, bodycam is fully disabled while holding a gun (if game still breaks, the issue is not bodycam)
+	disableBodycamWithGun = false
+	#Free-aim hand/sway while holding a gun
+	handSway = true
+	#Keep lens shader on while holding a gun (may conflict with TaCZ scopes)
+	lensShaderWithGun = false
+	#Mod IDs to treat as guns
+	namespaces = ["tacz", "mcs2gun"]
+
+[freeAim]
+	#Horizontal deadzone (degrees): camera can freely move this far
+	#Range: 0.0 ~ 40.0
+	deadzoneYaw = 7.0
+	#Vertical deadzone (degrees)
+	#Range: 0.0 ~ 40.0
+	deadzonePitch = 3.5
+	#How stiffly camera follows body (spring stiffness)
+	#Range: 1.0 ~ 600.0
+	followStiffness = 140.0
+	#Follow damping
+	#Range: 0.5 ~ 80.0
+	followDamping = 16.0
+	#Return-to-center strength
+	#Range: 0.0 ~ 100.0
+	centerStiffness = 6.0
+	#Maximum offset (degrees)
+	#Range: 1.0 ~ 90.0
+	maxOffset = 28.0
+
+[walking]
+	#Range: 0.0 ~ 5.0
+	bobYaw = 0.6
+	#Range: 0.0 ~ 5.0
+	bobPitch = 0.8
+	#Range: 0.0 ~ 5.0
+	bobRoll = 0.5
+	#Step kick (vertical)
+	#Range: 0.0 ~ 30.0
+	stepKickPitch = 6.0
+	#Step kick (side)
+	#Range: 0.0 ~ 30.0
+	stepKickRoll = 2.5
+	#Sprinting sway multiplier
+	#Range: 0.5 ~ 5.0
+	sprintMultiplier = 1.6
+
+[camera]
+	#Steadiness when aiming down sights (lower = steadier)
+	#Range: 0.0 ~ 1.0
+	adsSteady = 0.35
+	#Range: 0.0 ~ 2.0
+	breath = 0.18
+	#Range: 0.0 ~ 2.0
+	shake = 0.18
+	#Range: 0.0 ~ 2.0
+	leanForward = 0.28
+	#Range: 0.0 ~ 1.0
+	leanAcceleration = 0.03
+	#Range: 0.0 ~ 5.0
+	rollStrafe = 0.55
+	#Range: 0.0 ~ 1.0
+	rollTurn = 0.012
+
+[hand]
+	#Range: 0.0 ~ 2.0
+	independence = 0.8
+	#Range: 0.0 ~ 3.0
+	follow = 0.6
+	#Range: 1.0 ~ 600.0
+	stiffness = 90.0
+	#Range: 0.5 ~ 80.0
+	damping = 9.0
+	#Range: 1.0 ~ 60.0
+	max = 18.0
+
+[shake]
+	#Camera shake spring stiffness (higher = more shake, lower = softer). Default 65.0
+	#Range: 1.0 ~ 400.0
+	impactStiffness = 65.0
+	#Camera shake damping (higher value stops shake sooner = softer). Default 13.5
+	#Range: 0.1 ~ 200.0
+	impactDamping = 13.5
+	#Jump/landing impact multiplier: camera shake strength on landing. Default 1.0 (original behavior)
+	#Range: 0.0 ~ 5.0
+	landingImpactMult = 1.0
+	#Jump/landing glitch (screen distortion) multiplier. Default 1.0 (original behavior)
+	#Range: 0.0 ~ 5.0
+	landingGlitchMult = 1.0
+	#Fire recoil shake smoothing: higher value softens recoil shake. Default 1.0 (original behavior)
+	#Range: 0.1 ~ 5.0
+	recoilSmoothing = 1.0
+

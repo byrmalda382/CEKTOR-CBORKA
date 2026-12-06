@@ -1,0 +1,33 @@
+filename = 'vvp-alpha-beta-1.20.1-0.2.1.jar'
+name = '[SBW] Vintage Vehicle Pack'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.2.1'
+
+[download]
+hash = '77672f6bd077054422a0edbd4ce5a8db66b757ee7c2fe19dcf792ea992f4da0c96f04551de5b31dafabbd90ae0b34d7cc426b3529287c88d0e3b4e713f53eb3a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ScHJEcrM/versions/tY4CHyPC/vvp-alpha-beta-1.20.1-0.2.1.jar'
+
+[update.modrinth]
+mod-id = 'ScHJEcrM'
+version = 'tY4CHyPC'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'NcUtCpym'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Cd3DYqzn'
+type = 'REQUIRED'

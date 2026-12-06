@@ -1,0 +1,18 @@
+filename = 'leaningornot-1.20.1-0.3.5-BETA.jar'
+name = 'Leaning Or Not'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.3.5-BETA'
+
+[download]
+hash = '29a9af709369062a219288b21ad7c3d108e4a8c535e00ebd3501493f43855ed4606b27f71f961937a45acf1e31f245a3c2fa7493d900e2a5f4769dd905f82f16'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cct1LDq9/versions/fLjgZcHX/leaningornot-1.20.1-0.3.5-BETA.jar'
+
+[update.modrinth]
+mod-id = 'cct1LDq9'
+version = 'fLjgZcHX'

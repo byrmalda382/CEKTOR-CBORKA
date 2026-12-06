@@ -1,0 +1,276 @@
+
+[targeting]
+	#Forbid Shahed targets inside the forbidden zones.
+	blacklistEnabled = false
+	#Forbidden zones, each "x1,z1,x2,z2" (two opposite corners).
+	forbiddenZones = []
+	#Allow Shahed targets only inside the allowed zones. A drone of any kind, flown or flying on by
+	#itself, that leaves them is destroyed at their edge, and a Shahed or Flamingo in flight goes off there:
+	#nothing flies on through the world past them, loading it all the way.
+	whitelistEnabled = false
+	#Allowed zones, each "x1,z1,x2,z2" (two opposite corners).
+	allowedZones = []
+
+[explosions]
+	#Shahed explosion particles. Decided by the server for every player.
+	particles = true
+	#Amount of explosion particles, percent (100 = default).
+	#Range: 0 ~ 500
+	particleMultiplier = 100
+	#Whether strike drones - the Shahed and the jet Shahed - break blocks when they go off.
+	strikeDronesBreakBlocks = true
+	#Whether piloted drones - FPV, KVN, interceptors, the Mavic - and their warheads break blocks.
+	pilotedDronesBreakBlocks = true
+	#Shahed explosion sounds, delayed by distance. Decided by the server for every player.
+	customSounds = true
+
+[shahed]
+	#Shahed-136 hit points. At zero it is shot down. Bullets take them off as they hit; a blast counts
+	#for as much of them as it would against a 40-point airframe, so an interceptor, a flak burst
+	#or a missile brings one down as surely whatever this is set to.
+	#Range: 1.0 ~ 10000.0
+	health = 40.0
+	#Farthest a Shahed may fly from its launch point, blocks. The terminal's map shows 2000 blocks round
+	#it; route points further off can be typed in.
+	#Range: 100 ~ 30000
+	maxFlightRange = 2000
+	#Most waypoints in one route (at most 15).
+	#Range: 1 ~ 15
+	maxRouteWaypoints = 15
+	#Least distance between consecutive waypoints, blocks.
+	#Range: 50 ~ 1000
+	minWaypointDistance = 50
+	#Least distance between consecutive waypoints of a jet Shahed's route, blocks: it turns wide
+	#at its speed, and a point closer than this to the last one it can only fly past.
+	#Range: 120 ~ 3000
+	jetMinWaypointDistance = 150
+	#Least distance of any waypoint from the launch point, blocks.
+	#Range: 0 ~ 2000
+	minLaunchDistance = 100
+	#Highest cruise altitude (Y) a Shahed may be ordered to (at least 70).
+	#Range: 70 ~ 1000
+	maxAltitude = 320
+	#Jet Shahed (Shahed-238) hit points: a bigger, heavier airframe than the 136's. Blasts count as
+	#for the 136.
+	#Range: 1.0 ~ 10000.0
+	jetHealth = 200.0
+	#Flamingo cruise missile hit points. At zero it goes off
+	#in the air where it was hit. A blast counts for as much of them as it would against a 90-point
+	#airframe, so air defence brings one down as surely whatever this is set to.
+	#Range: 1.0 ~ 10000.0
+	flamingoHealth = 100.0
+
+[radar]
+	#Radius in which the radar shows drones, blocks.
+	#Range: 50 ~ 30000
+	detectRange = 1000
+
+[siren]
+	#Distance the air-raid siren can be heard, blocks.
+	#Range: 8 ~ 2000
+	range = 100
+
+[drones]
+	#Chunks loaded and streamed around a drone flown beyond its pilot's own view, radius.
+	#Applies per flying drone: this is the main chunk cost on a busy server.
+	#Past the pilot's own render distance more is sent than their client keeps.
+	#Range: 2 ~ 16
+	longRangeChunkRadius = 4
+	#Chance, percent, that ordnance under a drone goes off in the air when the drone is shot down.
+	#Range: 0 ~ 100
+	airburstChance = 35
+	#Whether drone batteries run down in flight: every piloted drone - the Mavics, FPV, KVN, P1-SUN,
+	#the Molniya. Off: they fly for as long as their pilots like, their flight time settings aside.
+	batteryDrain = true
+	#Whether the Bayraktar burns fuel in flight. Off: its tank is kept full - a fresh one's too - so it
+	#needs no canisters. Back on, it burns from that full tank.
+	fuelDrain = true
+
+#Mavic 3 Pro. The Mavic 3T uses these too, except where its own section says otherwise.
+[mavic3Pro]
+	#Battery life, seconds in the air.
+	#Range: 10 ~ 36000
+	flightSeconds = 300
+	#Control range, blocks.
+	#Range: 16 ~ 4000
+	controlRange = 500
+	#Impact speed that destroys it, km/h.
+	#Range: 1.0 ~ 1000.0
+	crashSpeed = 45.0
+	#Fastest powered descent, km/h. Keep it below crashSpeed.
+	#Range: 1.0 ~ 1000.0
+	maxDescentSpeed = 43.0
+	#Largest camera zoom.
+	#Range: 1.0 ~ 64.0
+	maxZoom = 8.0
+	#Hit points.
+	#Range: 1.0 ~ 10000.0
+	hitpoints = 6.0
+	#Gimbal speed against the player's mouse sensitivity.
+	#Each player's own: read from their own copy of this file, not the server's.
+	#Range: 0.05 ~ 2.0
+	lookSensitivity = 0.3
+
+[mavic3T]
+	#Battery life, seconds in the air.
+	#Range: 10 ~ 36000
+	flightSeconds = 480
+	#Control range, blocks.
+	#Range: 16 ~ 4000
+	controlRange = 1000
+	#Top speed, km/h.
+	#Range: 1.0 ~ 1000.0
+	topSpeed = 95.0
+
+#Flight shared by the P1-SUN, the FPV drone, the KVN and the Molniya.
+[fpvFlight]
+	#Battery life, seconds in the air.
+	#Range: 10 ~ 36000
+	flightSeconds = 180
+	#Control range, blocks.
+	#Range: 16 ~ 4000
+	controlRange = 1000
+	#Impact speed against terrain that destroys it, km/h.
+	#Range: 1.0 ~ 1000.0
+	crashSpeed = 70.0
+	#How fast the airframe follows the mouse, against the player's mouse sensitivity.
+	#Each player's own: read from their own copy of this file, not the server's.
+	#Range: 0.05 ~ 2.0
+	lookSensitivity = 0.9
+	#Rate mode (acro): the sticks set a rate of turn and nothing levels the drone, as on a real FPV quad.
+	#Off: simplified flight where the drone levels itself and holds height.
+	rateMode = true
+	#Rate mode: roll and pitch rate at full stick, degrees per second.
+	#Range: 60.0 ~ 1400.0
+	rollPitchRate = 420.0
+	#Rate mode: yaw rate at full stick, degrees per second.
+	#Range: 60.0 ~ 1400.0
+	yawRate = 300.0
+	#Rate mode: expo, softens the middle of the stick travel.
+	#Range: 0.0 ~ 0.9
+	expo = 0.2
+	#Rate mode: how far the virtual stick moves for a given mouse movement.
+	#Each player's own: read from their own copy of this file, not the server's.
+	#Range: 0.1 ~ 4.0
+	mouseGain = 1.0
+	#Rate mode: thrust-to-weight ratio at full throttle.
+	#Range: 1.1 ~ 8.0
+	thrustToWeight = 2.1
+	#Battery cells shown on the OSD.
+	#Range: 1 ~ 24
+	batteryCells = 8
+	#Battery capacity, mAh.
+	#Range: 100 ~ 50000
+	batteryMah = 3000
+	#Current draw at full load, amps.
+	#Range: 1.0 ~ 500.0
+	peakCurrent = 60.0
+	#Craft name shown at the top of the OSD.
+	#Each player's own: read from their own copy of this file, not the server's.
+	craftName = "P1SUN"
+	#Pitch at which the OSD horizon reaches the edge of its travel, degrees.
+	#Each player's own: read from their own copy of this file, not the server's.
+	#Range: 5 ~ 90
+	osdMaxPitch = 20
+	#Roll at which the OSD horizon reaches full tilt, degrees.
+	#Each player's own: read from their own copy of this file, not the server's.
+	#Range: 5 ~ 90
+	osdMaxRoll = 40
+
+[p1sun]
+	#Top speed, km/h.
+	#Range: 1.0 ~ 1000.0
+	topSpeed = 210.0
+	#Hit points. Also used by the FPV drone and the KVN.
+	#Range: 1.0 ~ 10000.0
+	hitpoints = 4.0
+	#Warhead explosion power (TNT is 4). Made to bring down Shaheds, not to break armour.
+	#Its blast does not touch Superb Warfare vehicles: they take only the damage below.
+	#Range: 0.0 ~ 16.0
+	warheadPower = 4.5
+	#Warhead damage to Superb Warfare vehicles, at the centre. Ramming one does no more.
+	#Range: 0.0 ~ 100000.0
+	vehicleDamage = 20.0
+	#Radius of that vehicle damage, blocks.
+	#Range: 0.0 ~ 100.0
+	vehicleRadius = 5.0
+
+[molniya]
+	#Hit points.
+	#Range: 1.0 ~ 10000.0
+	hitpoints = 30.0
+	#Warhead explosion power (TNT is 4).
+	#Range: 0.0 ~ 16.0
+	warheadBlast = 9.0
+	#Warhead damage to Superb Warfare vehicles.
+	#Range: 0.0 ~ 100000.0
+	warheadVehicleDamage = 300.0
+	#Radius of that vehicle damage, blocks.
+	#Range: 0.0 ~ 32.0
+	warheadVehicleRadius = 10.0
+
+#The hand-held drone detector, which picks up FPV, Molniya and P1-SUN video and hears Mavics
+#(not the fibre KVN, which sends nothing over the air).
+[detector]
+	#Distance a detector hears a drone from, blocks.
+	#Range: 16 ~ 4000
+	range = 500
+	#Chunks around the received drone sent to the detector's holder for its picture, radius.
+	#Only chunks the holder does not have already are sent, and only ones already loaded.
+	#Never more than the server's own view distance, whatever is set here.
+	#Range: 1 ~ 12
+	feedChunkRadius = 6
+	#Chunks around the received drone drawn as simplified far ground beyond that, radius; 0 for none.
+	#Each chunk is a hundred bytes or so, read off the disk without loading it where it is not loaded.
+	#Never more than the server's own view distance, whatever is set here.
+	#Range: 0 ~ 32
+	farGroundRadius = 16
+
+[bayraktar]
+	#Control range, blocks.
+	#Range: 16 ~ 30000
+	controlRange = 5000
+	#Endurance, seconds in the air.
+	#Range: 10 ~ 360000
+	flightSeconds = 3600
+	#Hit points. A blast counts for as much of them as it would against a 60-point airframe, so air
+	#defence brings one down as surely whatever this is set to.
+	#Range: 1.0 ~ 10000.0
+	hitpoints = 180.0
+	#Fuel tank, litres.
+	#Range: 1.0 ~ 100000.0
+	fuelLitres = 300.0
+	#Blocks a full tank is good for. Out of fuel, the engine stops. It flies about 36 blocks a second at
+	#its cruise of 130 km/h and 55 at full speed: the default is close to an hour at cruise and half an
+	#hour flat out, near its battery's flightSeconds.
+	#Range: 10 ~ 1000000
+	fuelRange = 120000
+
+#Far view: drones in flight beyond the view distance, for players with Distant Horizons. They are drawn
+#on its far terrain and hidden behind it, with their trails: a Shahed's exhaust, booster and smoke. On the
+#server these say what it sends; on a client, whether it asks and how far (the smaller of the two counts).
+#A modified client could read it as a radar of those drones within the distance, hidden or not.
+[farView]
+	#Whether far view is on.
+	enabled = true
+	#How far out they are shown, blocks (horizontal).
+	#Range: 64 ~ 4096
+	distance = 512
+	#Which drones: STRIKE (Shaheds, jet Shaheds, Flamingos), PILOTED (FPV, Mavics, Molniya, KVN,
+	#the Bayraktar and the other drones players fly), or BOTH.
+	#Allowed Values: STRIKE, PILOTED, BOTH
+	drones = "BOTH"
+	#Whether the launchers are shown too: the Shahed launch frame and the Flamingo trailer, with what
+	#stands on them, where they stand — their chunk loaded or not, as the server last saw them.
+	launchers = true
+
+#Teams: the vanilla /team.
+[teams]
+	#From whom a drone is safe. It is kept by the player who last set it down, linked a monitor to it,
+	#flew it or launched it (a Shahed or a Flamingo: who put it on the rails, then who launched it).
+	#TEAM: nobody else of its keeper's team can damage it. FRIENDLY_FIRE: the same, but only in a team
+	#with friendlyFire off, as that team's players are safe from each other. OFF: anyone can.
+	#Its keeper's own shots, and those of players in no team, damage it as ever.
+	#Allowed Values: TEAM, FRIENDLY_FIRE, OFF
+	droneProtection = "TEAM"
+

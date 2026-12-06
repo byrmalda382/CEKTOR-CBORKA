@@ -1,0 +1,21 @@
+filename = 'ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar'
+name = 'Ragdollified Player Corpses'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar'
+
+[download]
+hash = 'd44224fe5644240b7e2f5ed0770acd42e4330267'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9603713
+project-id = 1663157
+
+[[x-prismlauncher-dependencies]]
+addonId = '1417732'
+type = 'REQUIRED'

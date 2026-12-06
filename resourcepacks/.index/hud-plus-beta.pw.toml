@@ -1,0 +1,18 @@
+filename = 'Hud+.zip'
+name = 'Hud+ (beta)'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.0'
+
+[download]
+hash = '142c446c980d330afe9894f5e568bbc7fc110bc2016baa046b190a087020e7f6b58a31201d5e2c208f92dd81cd20bb37ca68d0d314e9cdccc0df42bfba51aa62'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/5owupIDQ/versions/3aLJiRv1/Hud%2B.zip'
+
+[update.modrinth]
+mod-id = '5owupIDQ'
+version = '3aLJiRv1'

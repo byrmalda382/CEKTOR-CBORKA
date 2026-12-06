@@ -1,0 +1,18 @@
+filename = 'tacticaldustfx-hotfix-forge-1.20.1-0.3.1.jar'
+name = '[SBW/TACZ] 💨 TacticalDustFX — Every Shot Kicks Up Dust '
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tacticaldustfx-forge-1.20.1-0.3.1.jar'
+
+[download]
+hash = 'c19ed6b66ec61a47b32b87a5d458958047ac57ae'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9225527
+project-id = 1400482

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "entries": {
+    "com.tacz.guns.GunMod|/assets/tacz/custom/tacz_default_gun|tacz_default_gun": "e4ee57327d3d4751c22ed5dc782e5d61",
+    "com.corrinedev.gunsandtargets.Gunpack|/addon/gunsandtargets|gunsandtargets": "07a9e3eb33d61b8f5367d3bfa30c9662",
+    "com.daffas_arsenal.DaffasArsenalGuns|/addon/daffas|daffas": "16a995e784234bdf1c374b3295d4082e",
+    "com.argos_garcia.elitex.EliteXQualityGuns|/assets/elitex/custom/elitex_quality_guns|elitex_quality_guns": "560b5018da519fea36c149b4dc6e71b0",
+    "com.corrinedev.maxstuff.MaxStuff|/assets/maxstuff/gunpack/maxstuff|maxstuff": "16ffe4fc41552fd582d8fd2c2cdf2400",
+    "com.corrinedev.addon.Gunpack|/addon/endlessammo|endlessammo": "0aa3b992d382686ea58abfab88051af7"
+  }
+}

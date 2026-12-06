@@ -1,0 +1,29 @@
+filename = 'gbf-1.0.2.jar'
+name = 'GeckolibBetterFPS'
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.0.2'
+
+[download]
+hash = 'c211b90eff1c91643ecdd1af9de32f01f4d0e272a31b791fd54e1869e6dca35d019502a16b2394ab40fa554623edf2a07631e4725523fcd787b91e23cafbb86a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CZyWdBUo/versions/tlhG5poa/gbf-1.0.2.jar'
+
+[update.modrinth]
+mod-id = 'CZyWdBUo'
+version = 'tlhG5poa'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5ZwdcRci'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'sk9rgfiA'
+type = 'REQUIRED'

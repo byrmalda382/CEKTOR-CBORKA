@@ -1,0 +1,21 @@
+filename = 'viewmodel_tuner-forge-1.20.1-1.1.1.jar'
+name = '[TaCZ] ViewModel Tuner'
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.1+1.20.1-forge'
+
+[download]
+hash = '8ac96afe108607aae90aea561f2d45885d80d7bc93f2c8fee969f51a59c6703c685e07b17a99c0a28f24cced7eb633ddaa3f650a8e7df700e439c4b220abf918'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/2Esur87n/versions/rn6unx2g/viewmodel_tuner-forge-1.20.1-1.1.1.jar'
+
+[update.modrinth]
+mod-id = '2Esur87n'
+version = 'rn6unx2g'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SzzJttH8'
+type = 'OPTIONAL'

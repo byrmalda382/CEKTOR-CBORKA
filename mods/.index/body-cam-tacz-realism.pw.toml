@@ -1,0 +1,29 @@
+filename = 'bodycam-tacz-realism-forge-1.20.1-1.2.0.jar'
+name = 'Body Cam: TaCZ Realism'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'bodycam-tacz-realism-forge-1.20.1-1.2.0.jar'
+
+[download]
+hash = '15196f297f0efb34535686ea501482aedcb0fbff'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9750276
+project-id = 1798898
+
+[[x-prismlauncher-dependencies]]
+addonId = '1715467'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1753519'
+type = 'OPTIONAL'

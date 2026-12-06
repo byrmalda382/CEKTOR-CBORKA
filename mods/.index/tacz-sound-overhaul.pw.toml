@@ -1,0 +1,21 @@
+filename = 'taczsoundoverhaul 0.2.jar'
+name = 'TACZ Sound Overhaul'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'tacz sound overhaul 0.2'
+
+[download]
+hash = 'e3518de50a00026687a0322b4e64ed7da2bf217d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8096025
+project-id = 1542278
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'

@@ -1,0 +1,14 @@
+# Tactical Military Patches
+# curios_slots: enable Curios slots (2 left sleeve, 2 right sleeve, 1 back) and turn off the old item based patches. Apply with /reload or rejoin.
+# size.<mod>.<kind>: patch size multiplier, 1.0 = default size of the patches.
+curios_slots = false
+size.mm_armor.sleeve = 1.0
+size.mm_armor.back = 1.0
+size.caps_awim.sleeve = 1.0
+size.caps_awim.back = 1.0
+size.warbornrenewed.vest = 1.0
+size.warbornrenewed.helmet = 1.0
+size.brimm.vest = 1.0
+size.brimm.helmet = 1.0
+size.curios.sleeve = 1.0
+size.curios.back = 1.0

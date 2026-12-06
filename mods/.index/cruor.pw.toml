@@ -1,0 +1,18 @@
+filename = 'cruor-forge-1.20.1-0.1.5-beta.jar'
+name = 'Cruor'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'cruor-forge-1.20.1-0.1.5-beta.jar'
+
+[download]
+hash = 'dff44f827719e937bc741ce955a3f67412f8c1a9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9484420
+project-id = 1729277

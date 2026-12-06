@@ -1,0 +1,33 @@
+filename = 'taczadditions-forge-1.20.1-1.3.7-hotfix2.jar'
+name = 'TaCZ Additions'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'taczadditions-forge-1.20.1-1.3.7-hotfix2.jar'
+
+[download]
+hash = '4b2a6d1ccda10e96e4a5cb7cf5a35324f3c404c1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9499690
+project-id = 1356005
+
+[[x-prismlauncher-dependencies]]
+addonId = '551736'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1373023'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028108'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '227874'
+type = 'OPTIONAL'

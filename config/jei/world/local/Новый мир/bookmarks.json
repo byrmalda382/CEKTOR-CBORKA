@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:wheat_seeds\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"tacz:attachment\",tag:{AttachmentId:\"tacz:muzzle_silencer_knight_qd\"}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"superbwarfare:container\",tag:{BlockEntityTag:{EntityType:\"superbwarfare:lav_ad\",id:\"superbwarfare:container\"}}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"tacz:ammo\",tag:{AmmoId:\"tacz:556x45\"}}"}
+]

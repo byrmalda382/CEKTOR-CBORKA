@@ -1,0 +1,25 @@
+filename = 'tacz-firstaid-compat-1.0.0.jar'
+name = '[TaCZ] FirstAid Compat'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '83b30959c1571cf4194bd3f5a9690e9b74f33488475567d46143179227a348325f9c1d6050d2165cc2142c84c64d4488d522f68b2434e0cde251286fb46fdf70'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YCb1XINQ/versions/IslrO4fX/tacz-firstaid-compat-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'YCb1XINQ'
+version = 'IslrO4fX'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'eTiYU57B'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SzzJttH8'
+type = 'REQUIRED'

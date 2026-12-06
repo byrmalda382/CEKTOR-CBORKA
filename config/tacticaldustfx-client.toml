@@ -1,0 +1,71 @@
+
+[effects]
+	#Overall effect budget: LOW, MEDIUM, HIGH or ULTRA.
+	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
+	quality = "HIGH"
+	#Fine multiplier on top of the quality preset.
+	#Range: 0.0 ~ 3.0
+	particleDensity = 1.0
+	#Faint dust and gun smoke that hang in the air (much longer indoors).
+	lingeringDust = true
+	#Sparks bouncing off metal and stone.
+	sparks = true
+	#Chips of the hit block.
+	debris = true
+	#Impacts further away than this (in blocks) spawn no particles.
+	#Range: 16 ~ 256
+	maxEffectDistance = 96
+	#Thin out effects while the frame rate is low.
+	adaptiveQuality = true
+	#Frame rate under which adaptive quality starts reducing effects.
+	#Range: 10 ~ 240
+	lowFpsThreshold = 40
+	#Splashes where bullets hit water and bubble trails behind bullets under water.
+	waterEffects = true
+
+[weapons]
+	#Smoke from the muzzle and the ejection port when a gun fires.
+	muzzleSmoke = true
+	#Spent casings fly out of guns and stay on the ground.
+	casings = true
+	#Seconds a spent casing lies on the ground.
+	#Range: 1 ~ 600
+	casingLifetimeSeconds = 20
+	#Casings kept at once; the oldest disappear first.
+	#Range: 0 ~ 4096
+	maxCasings = 256
+
+[footsteps]
+	#Footprints on sand, dirt, mud, snow and settled dust.
+	footprints = true
+	#Small dust puffs kicked up by steps on loose ground.
+	stepDust = true
+	#Seconds a footprint stays.
+	#Range: 1 ~ 600
+	footprintLifetimeSeconds = 30
+
+[camera]
+	#Shake the camera a little: own shots, rounds passing close by, nearby hits and explosions.
+	shake = true
+	#Strength of the camera shake.
+	#Range: 0.0 ~ 3.0
+	shakeStrength = 1.0
+
+[bulletHoles]
+	#Render bullet holes.
+	enabled = true
+	#Bullet holes kept on this client; the oldest disappear first.
+	#Range: 0 ~ 8192
+	maxHoles = 1024
+	#Render distance of bullet holes and footprints in blocks.
+	#Range: 8 ~ 256
+	renderDistance = 96
+
+[sound]
+	enabled = true
+	#Volume of impact, casing and splash sounds (also scaled by the Blocks slider).
+	#Range: 0.0 ~ 2.0
+	volume = 1.0
+	#Distant impacts are heard after they are seen (speed of sound, ~17 blocks per tick).
+	speedOfSoundDelay = true
+

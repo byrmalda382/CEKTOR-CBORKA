@@ -1,0 +1,18 @@
+filename = 'traversable_leaves-2.1.2-1.20.1.jar'
+name = 'Traversable Leaves [FORGE]'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'traversable_leaves-2.1.2-1.20.1.jar'
+
+[download]
+hash = '8b96e36fbcd46f0035724a2acb0fff7162b59022'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9415898
+project-id = 1153710

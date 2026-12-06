@@ -1,0 +1,25 @@
+
+["UI Overlays"]
+	#Show the target's name while observing
+	showNameOverlay = true
+	#Show the target's health hearts while observing
+	showHealthOverlay = true
+	#Show the exit instruction while observing
+	showShiftOverlay = true
+	#Show a progressively stronger red vignette and subtle signal flicker when taking damage while observing
+	showDamageVignette = true
+
+["GUI Colors"]
+	#Hex color code for standard online player names
+	colorStandard = "FFFFFF"
+	#Hex color code for jammed online player names
+	colorBlocked = "FF5555"
+	#Hex color code for observing players
+	colorObserving = "5555FF"
+	#Hex color code for dimensions in the Dimension Locator
+	colorDimension = "55FF55"
+	#Hex color code for out of range player names without reach
+	colorOutOfRange = "FFFF55"
+	#Hex color code for player names in another dimension while having Reach I
+	colorOtherDimension = "FFAA00"
+

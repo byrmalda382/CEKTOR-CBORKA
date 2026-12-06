@@ -1,0 +1,18 @@
+filename = 'mm_armor-1.1.0-forge-1.20.1.jar'
+name = "Miklos' Military Armor"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = 'ebfc21f459aae7e13355139a354ffbbb2a61bb97cc72256a257f18de42495b33fac99a4aad86f8663b7cff93d2d1b12cbb455463a5fe42d9a43c850c17cb05a7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1gxi0cee/versions/rzigtoqS/mm_armor-1.1.0-forge-1.20.1.jar'
+
+[update.modrinth]
+mod-id = '1gxi0cee'
+version = 'rzigtoqS'
