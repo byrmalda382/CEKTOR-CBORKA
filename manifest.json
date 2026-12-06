@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-06T11:53:01Z",
- "file_count": 3468,
- "total_size": 413343260,
+ "generated": "2026-12-06T11:56:14Z",
+ "file_count": 3469,
+ "total_size": 459685846,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3702,6 +3702,11 @@
    "path": "mods/taczso-forge-1.20.1-1.4.3.jar",
    "size": 895080,
    "sha256": "7a8e0449f1a05224a04bbdef58860272d0602004206181d9198fe100d60696c1"
+  },
+  {
+   "path": "mods/taczsoundoverhaul 0.2.jar",
+   "size": 46342586,
+   "sha256": "8f115e14fa68aa31a934c129e7a025cad329d176cc32e9a4728d3a208094594e"
   },
   {
    "path": "mods/tacztf-forge-1.20.1-1.0.0.jar",
