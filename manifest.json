@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-07T13:17:51Z",
- "file_count": 3448,
- "total_size": 411150408,
+ "generated": "2026-12-07T13:34:44Z",
+ "file_count": 3449,
+ "total_size": 412605919,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3534,6 +3534,11 @@
    "sha256": "f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae"
   },
   {
+   "path": "mods/ragdollified-forge-1.20.1-1.2.2.jar",
+   "size": 1452348,
+   "sha256": "8ae7bd251883e559f96283ec2b2dcff7b457ee2573d7404fe3df17a648b7c657"
+  },
+  {
    "path": "mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
    "size": 568608,
    "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
@@ -3625,8 +3630,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1842269,
-   "sha256": "d969422d9f66c8ba5ecdb173c767bea96a665d730167460644eb6596d8f568e7"
+   "size": 1845432,
+   "sha256": "15c21d256ed627c4c8ee24bcdf0f2855ba4454150f658c92a4b2446a4b694aef"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
