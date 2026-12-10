@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-10T10:29:21Z",
- "file_count": 3449,
- "total_size": 412621079,
+ "generated": "2026-12-10T10:33:15Z",
+ "file_count": 3460,
+ "total_size": 412648213,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -26,7 +26,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2196,
-   "sha256": "8b42cc647c11c6cc113c8323aba7056313d6b165e028ca2a6592fb14b1c4536e"
+   "sha256": "e346cfb22716e8ca8b2974fb5781a36c6b2032ca25d8e440021d154b05620103"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -406,7 +406,7 @@
   {
    "path": "config/oculus.properties",
    "size": 288,
-   "sha256": "6e3704215ecd3f7a2e54153ef3ff181fb9b7068b0399bfbcdde5e8915199daee"
+   "sha256": "255e0cd83187dc2d63333da4ed38e3b7f87fb5e30f6700b75aa219b7ad342b9a"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -447,6 +447,16 @@
    "path": "config/presencefootsteps/userconfig.json",
    "size": 427,
    "sha256": "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
+  },
+  {
+   "path": "config/ragdollified/ragdollified-client.toml",
+   "size": 2262,
+   "sha256": "64178aada5d4647c3dd3368a50b25e81e4727ab541ffe9d3e0b28c2ba372f281"
+  },
+  {
+   "path": "config/ragdollified/ragdollified-common.toml",
+   "size": 16328,
+   "sha256": "3e06d958b34147a35671284e63eeb8cb28f40007c3bc33c19ce6b877a47bc1e3"
   },
   {
    "path": "config/screendeath/screendeath-client.toml",
@@ -892,6 +902,51 @@
    "path": "config/warbornrenewed-common.toml",
    "size": 331,
    "sha256": "8e877b4a47edb24a6201890fa3f324d86e01c14ffe8c78ebec3bdda37c98fcb9"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_air_defense.nbt",
+   "size": 1045,
+   "sha256": "b8ea469fb7f7f9a630d064e46f03cc6a03fc3ba1ea04280a7b0cad2e377b8978"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_assault_1.nbt",
+   "size": 925,
+   "sha256": "0bda82fdd653a9bd89ab7277a6e20e39f94e8cb6b6c422de129e9944284c91ee"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_assault_2.nbt",
+   "size": 887,
+   "sha256": "d2afd543e639070754aaa23657ef4aa234a018c79fd536141292923900e9b169"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_assault_3.nbt",
+   "size": 929,
+   "sha256": "712db684a78e6aff6e134ed9c03e28546a14a85b861daea301559618d901a06d"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_grenadier.nbt",
+   "size": 995,
+   "sha256": "4609f38dc965eae3cafd2f6e59d29912069e39a8fc603b7221eb741df6c5efa8"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_light_assault.nbt",
+   "size": 928,
+   "sha256": "c21d0c571dacf45a7d57ccc83aa178ab638d308cc7ea43ccf1547d5c0843bc40"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_machine_gunner.nbt",
+   "size": 963,
+   "sha256": "dc0a716c4d6453afcf94a449e0daca629a90aaf5c10769e149a9e56afbf72b56"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_operator.nbt",
+   "size": 876,
+   "sha256": "0b83f90c4651251ccc09660ee4f0473799bcf5f31a697f09675cb9b566e3ed09"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_scout.nbt",
+   "size": 996,
+   "sha256": "9e0f817e4639c35caa0310ddd971cd630a8faf547ed0ada6a95822b371babf98"
   },
   {
    "path": "config/warfareclasses/kits/team2_Volonter.nbt",
