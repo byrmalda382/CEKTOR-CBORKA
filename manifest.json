@@ -4,7 +4,7 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-10T11:32:24Z",
+ "generated": "2026-12-10T11:33:35Z",
  "file_count": 3460,
  "total_size": 412648217,
  "dirs": [
@@ -26,7 +26,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2196,
-   "sha256": "89a36fb350ebff95edabe5d59f16b540d51c3194f449c2681916bfe46c5db0eb"
+   "sha256": "4b74bab5061bbef3406bfcb38abad22451ac07cee05e19e7eaf2f0b8e5f60ada"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -41,7 +41,7 @@
   {
    "path": "config/badycam-state.properties",
    "size": 72,
-   "sha256": "e3d671ff09aee664c42ea8e8b35cf7a654c3a77da8696ac3fd7bf43c097e9d75"
+   "sha256": "c00285f30d2ed893c43c6b1f9dc236a544a8d687c8ba89153c52ed8bda36b58f"
   },
   {
    "path": "config/betterthirdperson-common.toml",
@@ -76,7 +76,7 @@
   {
    "path": "config/bodycam-tacz.properties",
    "size": 607,
-   "sha256": "9a109a963159ee329eb67c18bd259dc4093875f57c6f8f9a5e175b3d1191c1f5"
+   "sha256": "e81368fcc9fc68861685a18a982ad58a6f9ceb46246b25e3fa363a25454c246b"
   },
   {
    "path": "config/bodycamcomponent-common.toml",
@@ -146,7 +146,7 @@
   {
    "path": "config/epicdeathscreen/client.properties",
    "size": 239,
-   "sha256": "19f5d0fb294454b0fbf1cce11382f3bf6f278fdad7419c51c0802cd4aa2c6c56"
+   "sha256": "48e63a711ed2acf5027c837830736c383b56359a6fbf0e9e4f79154dfe35737a"
   },
   {
    "path": "config/epicdeathscreen/phrases/README.txt",
@@ -406,7 +406,7 @@
   {
    "path": "config/oculus.properties",
    "size": 287,
-   "sha256": "e94eb9ad5798d9a101f01aa915355cb9ac1fc6bd862f0ffe378bfb0add3f27ff"
+   "sha256": "a1c1e6d627988fdd59fb93a827d2c1e16955607096d966333ff98e814fec5f80"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -801,7 +801,7 @@
   {
    "path": "config/tacz_kill_feed.properties",
    "size": 250,
-   "sha256": "72411f35aade710710a3848b06029e4d0d9c6d4a4517b3f916e761d1768c715d"
+   "sha256": "6efea5db018279f7491b0d6bf5b5d9334bb70761a1f4080ac9177ad52cc585bc"
   },
   {
    "path": "config/tacz_tactical_breaching-common.toml",
@@ -3771,7 +3771,7 @@
   {
    "path": "shaderpacks/BSL_v10.1.8.zip.txt",
    "size": 160,
-   "sha256": "4f1ee33c91b3188081d5d561103b29d8f94eaa0573532bf68a4ff04c5f37f4cb"
+   "sha256": "354244f716ae92769108ab6a9a76614dc6e77aafe115bd6d007a7078c9808c93"
   },
   {
    "path": "shaderpacks/Body Camera Shader - V1.6.2.zip",
@@ -3781,7 +3781,7 @@
   {
    "path": "shaderpacks/Body Camera Shader - V1.6.2.zip.txt",
    "size": 132,
-   "sha256": "ef4134969a89249a29316bca9f4412923dea9de13f5cd873b2a0c01f0742752e"
+   "sha256": "b15ff2e34a25aa1b64bae514b711a7bbd4e06ea4cde03d0801f096548f0777f8"
   },
   {
    "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
@@ -3791,7 +3791,7 @@
   {
    "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt",
    "size": 203,
-   "sha256": "39acd6a6ec5008b02504866a4102af14b0fd14adf71035dc325122357a6b379e"
+   "sha256": "58742f760f77723af55af08df57042cdc186ab0d1d4893b929e7e35c14178d93"
   },
   {
    "path": "shaderpacks/body-camera-shader.pw.toml",
@@ -3821,7 +3821,7 @@
   {
    "path": "shaderpacks/photon_v1.4.zip.txt",
    "size": 233,
-   "sha256": "2ef5da13c3cb7c92fcc8e31ac0914a305e97253718be10dbcdf902499957fb74"
+   "sha256": "edb6e78cfafa54e6a0fc6cb22ee6f0e96d09faadc914accbcd147cd198634917"
   },
   {
    "path": "tacz/.export-state.json",
