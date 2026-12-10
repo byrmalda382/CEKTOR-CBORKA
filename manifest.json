@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-10T11:33:35Z",
- "file_count": 3460,
- "total_size": 412648217,
+ "generated": "2026-12-10T12:16:42Z",
+ "file_count": 3464,
+ "total_size": 419272974,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -364,6 +364,16 @@
    "sha256": "bdec3b93960e7eb668779b201c0d483f569c9fc10c140d86900e0f9e2539017b"
   },
   {
+   "path": "config/lrtactical-client.toml",
+   "size": 199,
+   "sha256": "4e6a04bad1226d0691f13d43adca9ba261c9237305f1f6757f08040a678b448e"
+  },
+  {
+   "path": "config/lrtactical-common.toml",
+   "size": 360,
+   "sha256": "bbc36c3d894b632e919513f30373a90a9ea1db9ee4f7651d69393f863726b779"
+  },
+  {
    "path": "config/mezz_config/client/default/settings.ini",
    "size": 1452,
    "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
@@ -520,8 +530,8 @@
   },
   {
    "path": "config/sound_physics_remastered/sound_rates.properties",
-   "size": 94606,
-   "sha256": "e207c098c6559b6aa7817094d1100e5c6c463c60dc75253ddd22304ca0d91a75"
+   "size": 94672,
+   "sha256": "344b630f7c3eacd79f449ae4d27cc6b67c8d8322207dbc2bf1eeb7e908063b75"
   },
   {
    "path": "config/sound_physics_remastered/soundphysics.properties",
@@ -3179,6 +3189,11 @@
    "sha256": "3f3398d44e1673e54c4ae2d3821741117203b7295511bae9c0de2cff6c79745e"
   },
   {
+   "path": "mods/.index/lr-tactical.pw.toml",
+   "size": 686,
+   "sha256": "791fdeaef24c736622cbeb0205a6ba2605a3dece0cac10f057b8d2aa1e849178"
+  },
+  {
    "path": "mods/.index/maxstuff.pw.toml",
    "size": 624,
    "sha256": "fbc3467bf605644846e8c926d41cf9ac34375c54a704c20d390539ff30af2598"
@@ -3527,6 +3542,11 @@
    "path": "mods/leaningornot-1.20.1-0.3.5-BETA.jar",
    "size": 65439,
    "sha256": "f777f326921a68b70025fd19f367f6e9d1526aa32b6a8225334dcf575000d058"
+  },
+  {
+   "path": "mods/lrtactical-forge-1.20.1-0.4.4.jar",
+   "size": 6623446,
+   "sha256": "0cde358e4828d5781ec4feb30f8a5b08efaea94a0b103670e4c766d6ce54ed1c"
   },
   {
    "path": "mods/maxstuff-legacy-1.8.3_hotfix.jar",
