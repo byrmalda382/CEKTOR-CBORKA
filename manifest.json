@@ -4,7 +4,7 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-10T11:00:51Z",
+ "generated": "2026-12-10T11:32:24Z",
  "file_count": 3460,
  "total_size": 412648217,
  "dirs": [
@@ -26,7 +26,7 @@
   {
    "path": "config/asyncparticles/asyncparticles-mixin.properties",
    "size": 2196,
-   "sha256": "aec9cd0d7d69271adb6459af15f3cbb0eb522f0cf15ca4b5526f14e34e14cdda"
+   "sha256": "89a36fb350ebff95edabe5d59f16b540d51c3194f449c2681916bfe46c5db0eb"
   },
   {
    "path": "config/asyncparticles/asyncparticles.json",
@@ -406,7 +406,7 @@
   {
    "path": "config/oculus.properties",
    "size": 287,
-   "sha256": "7c6da0681860a0ef32c3a3ccd7845cefaabd3fa05a16b5244c8eb9470f4a1608"
+   "sha256": "e94eb9ad5798d9a101f01aa915355cb9ac1fc6bd862f0ffe378bfb0add3f27ff"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -3791,7 +3791,7 @@
   {
    "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt",
    "size": 203,
-   "sha256": "4602730e31718fa486f319967395597ac79d95555934df3248e18c9ceb01247c"
+   "sha256": "39acd6a6ec5008b02504866a4102af14b0fd14adf71035dc325122357a6b379e"
   },
   {
    "path": "shaderpacks/body-camera-shader.pw.toml",
