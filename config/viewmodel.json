@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "affectVanillaItems": false,
-  "positionMainX": 0.0,
-  "positionMainY": -0.097,
+  "positionMainX": -0.01,
+  "positionMainY": -0.12,
   "positionMainZ": 0.0,
   "rotationMainX": 0.0,
   "rotationMainY": 0.0,

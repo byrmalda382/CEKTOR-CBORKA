@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-11T15:16:55Z",
+ "generated": "2026-12-11T15:40:28Z",
  "file_count": 3464,
- "total_size": 419290972,
+ "total_size": 419291283,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -415,8 +415,8 @@
   },
   {
    "path": "config/oculus.properties",
-   "size": 287,
-   "sha256": "a1c1e6d627988fdd59fb93a827d2c1e16955607096d966333ff98e814fec5f80"
+   "size": 284,
+   "sha256": "5031f8433f8e81760be4a189e4e5d069d0607c7a5d3d0be22c8ae1e1c5c54d5f"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -900,8 +900,8 @@
   },
   {
    "path": "config/viewmodel.json",
-   "size": 417,
-   "sha256": "131a5804fedcd35b15ac103c5f7854ca7392b01fef8644e308508ed2f3cb9f20"
+   "size": 418,
+   "sha256": "5c0123ddc313f57f162fbd1b0e779968448907bfa75f3c97d781dac7834c7412"
   },
   {
    "path": "config/warborn-armor.toml",
@@ -3705,8 +3705,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1878590,
-   "sha256": "4e29701434b38556384409f7aa5ee80f5b39e7efac960d11098b76d74adfdcf5"
+   "size": 1878903,
+   "sha256": "c5af9903fb998527753b3da8e7b81e6e92d34e67c6b718fa4ecba287b92d9c4f"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
