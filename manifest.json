@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-11T18:52:26Z",
- "file_count": 3464,
- "total_size": 419297602,
+ "generated": "2026-12-11T18:57:07Z",
+ "file_count": 3463,
+ "total_size": 419299033,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -959,54 +959,49 @@
    "sha256": "9e0f817e4639c35caa0310ddd971cd630a8faf547ed0ada6a95822b371babf98"
   },
   {
-   "path": "config/warfareclasses/kits/team2_Volonter.nbt",
-   "size": 647,
-   "sha256": "73540889569862b001b1c39e6ed645a8991b894c42d7b5d4cd090343bfb0dbca"
-  },
-  {
    "path": "config/warfareclasses/kits/team2_air_defense.nbt",
-   "size": 803,
-   "sha256": "18c998e369c73316f94d8da459fce461263af757a0bc2447fcc93814e11783fb"
+   "size": 1082,
+   "sha256": "83907a645b54af82cdfae3218a39e66dce13a522fa699c9811d83f66c903f0cf"
   },
   {
    "path": "config/warfareclasses/kits/team2_assault_1.nbt",
-   "size": 920,
-   "sha256": "97cf22920e674121c0bd958329c85f6bcfef9007ed330545f844e586a2fee184"
+   "size": 1019,
+   "sha256": "cb0c8d832651d7ba6f67dea11c956ca295fc02b3832a2f3933b44b22bcb27ed8"
   },
   {
    "path": "config/warfareclasses/kits/team2_assault_2.nbt",
-   "size": 888,
-   "sha256": "be6338873a22c784591273e9f5056101d2fc9e9b8f7f46c52c1109d2f87375cb"
+   "size": 956,
+   "sha256": "d6226fd994d42b57ac15fc1b19484398f3e0941e2e14d39dfd3a674d6ee3bb0c"
   },
   {
    "path": "config/warfareclasses/kits/team2_assault_3.nbt",
-   "size": 701,
-   "sha256": "a5db352c65e3f4e59fe8a2fcefbeb354891f52ab9802e381fa1c41049a3b5c9c"
+   "size": 949,
+   "sha256": "45459a2ee6374a1a9e029128c63d896a783788d158159d727e904a2c6b78ed6a"
   },
   {
    "path": "config/warfareclasses/kits/team2_grenadier.nbt",
-   "size": 740,
-   "sha256": "bd1bc842aad0f6c06ccb9de2c147d2babe02236a70c65e6585b2897c07f26754"
+   "size": 1046,
+   "sha256": "a20d0a7684c449afaa882ebc11e6f4c728618b5a53272d5d203ba8d82a6de844"
   },
   {
    "path": "config/warfareclasses/kits/team2_machine_gunner.nbt",
-   "size": 667,
-   "sha256": "ff1a01ecffd3c1f5d3b84a3b5c33730111221db766a6b308bed651cf28d70b0c"
+   "size": 907,
+   "sha256": "db6a72012169391ebd4a4b8a035d993bd0979d875199eb673a06c644c8a21bc7"
   },
   {
    "path": "config/warfareclasses/kits/team2_operator.nbt",
-   "size": 703,
-   "sha256": "fb765012a4bec6ca245d61608a4e3619a9cd980761655c4dc37762ee0aebc3c0"
+   "size": 919,
+   "sha256": "95c0844ef65f9a3c35530d166c5833ae0f781b8405bce2cc2c25e02bc3ee3ab7"
   },
   {
    "path": "config/warfareclasses/kits/team2_scout.nbt",
-   "size": 666,
-   "sha256": "abb55f491a5607cf7716da0863e5d08c3901883d07e6af89cd67864034d07cfe"
+   "size": 968,
+   "sha256": "4722782d77ad0bc1f2507f573c17cb5488cc364ab93472d9cbe3e7cb7b5fa4c9"
   },
   {
    "path": "config/warfareclasses/kits/team2_volunteer.nbt",
-   "size": 644,
-   "sha256": "59632ca0013100098aa3e065dafa2952c92e0ffecf374d152eea277054aca258"
+   "size": 1020,
+   "sha256": "48c2e8d7161641b3d4f7c2d08d6e10d5ed26d78acb785dfc6f51335bbbb176cf"
   },
   {
    "path": "config/wrbcapturepoint-client.toml",
@@ -3705,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1885221,
-   "sha256": "90cb99afbe93143a3d1cd0488ec74f9348279584eb983ace366429623159b339"
+   "size": 1885165,
+   "sha256": "42d8635b73027787b599562219bbf16f4bd2cbe52b0c372cf16944b93d1216b2"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
