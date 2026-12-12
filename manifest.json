@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-12T12:48:08Z",
+ "generated": "2026-12-12T19:23:25Z",
  "file_count": 3463,
- "total_size": 419302607,
+ "total_size": 419305042,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -900,8 +900,8 @@
   },
   {
    "path": "config/viewmodel.json",
-   "size": 418,
-   "sha256": "5c0123ddc313f57f162fbd1b0e779968448907bfa75f3c97d781dac7834c7412"
+   "size": 419,
+   "sha256": "64418688895892359bac789bfdbfb42b4e829813d7c025e6e9dd75ded01bc6b4"
   },
   {
    "path": "config/warborn-armor.toml",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1888739,
-   "sha256": "28a64d4518262b5559e219f5259febc2ba5cee89ef59c1504bd1b59695dad505"
+   "size": 1891173,
+   "sha256": "8c388b7428e9ef746da13faa4ef4ccca924efed7f767036da5b33f7bfec5d936"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
