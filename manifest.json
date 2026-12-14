@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-14T14:12:33Z",
+ "generated": "2026-12-14T14:21:16Z",
  "file_count": 3463,
- "total_size": 419338212,
+ "total_size": 419350377,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1924343,
-   "sha256": "703b5db5cb7005c59b17bd934f2e47bd4206bc44317085abb70520a1fab34b9f"
+   "size": 1936508,
+   "sha256": "f251d6f54bde8a9207ab8fb693d88dfa75167fc9c9563acd437f873da8e8953d"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
