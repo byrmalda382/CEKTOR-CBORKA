@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-15T20:16:46Z",
+ "generated": "2026-12-15T21:53:03Z",
  "file_count": 3463,
- "total_size": 419399661,
+ "total_size": 419403235,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -801,7 +801,7 @@
   {
    "path": "config/tacz-client.toml",
    "size": 6092,
-   "sha256": "d06dc1bb3568d47b0b4a546bd032eb7710eb201551a1d08a873fe899a0b4d0d9"
+   "sha256": "87d012852d2a0456c8c2ea25687b43a6d7109e55cfc68dab4b42b681a127a4ff"
   },
   {
    "path": "config/tacz-common.toml",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1985790,
-   "sha256": "aac6213f2c15a88e1fbb927d817925aa384b9a34d7df8a01da0a8a2e16d745cd"
+   "size": 1989364,
+   "sha256": "d953f8d0ae121e34b4ab45d7fc14d7ff0d7ebde3e25cd2d9770966731feea4d0"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
