@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-16T13:13:37Z",
+ "generated": "2026-12-16T14:54:15Z",
  "file_count": 3463,
- "total_size": 419412443,
+ "total_size": 419389995,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -540,8 +540,8 @@
   },
   {
    "path": "config/superbwarfare-client.toml",
-   "size": 3774,
-   "sha256": "92e30303482d10e1634cae9542d7ac85ddc532960aef23a328ed9c8c98095774"
+   "size": 3775,
+   "sha256": "3a441f6b67b619c03c7ff1690ddc942e03fd53259fb618cc13d60c571f3dfa30"
   },
   {
    "path": "config/superbwarfare-common.toml",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1998571,
-   "sha256": "2a2950d55685ec8d93b486447d34ac3c40b9d0b4fb2827fcc83b55c6b5fff829"
+   "size": 1976122,
+   "sha256": "d5c02beaf12e1d924199ee741a67ee72ff116723947a0aac4862196e6e276589"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
