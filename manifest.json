@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-16T17:39:05Z",
+ "generated": "2026-12-16T18:39:16Z",
  "file_count": 3463,
- "total_size": 419382791,
+ "total_size": 419412456,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -66,7 +66,7 @@
   {
    "path": "config/bodycam-experimental.json",
    "size": 1641,
-   "sha256": "51584be846a3249803c6a45745aabba47a2282b872df9b04a555afb463e896af"
+   "sha256": "a8394f7ed93026436cdeae9f9437f076c32b0f32230a9f3c3c369283799e7c3f"
   },
   {
    "path": "config/bodycam-tacz-mounts.json",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1968918,
-   "sha256": "e904c3a494d7670d9db2a1ebafd8053a5213924f3b9544918ecdc867d039f040"
+   "size": 1998583,
+   "sha256": "1e96c3cbd300168fd3e9ff78cbb4bfb5d48d1dd417481166682c60cbcad89c66"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
