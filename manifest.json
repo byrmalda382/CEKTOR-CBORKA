@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-15T21:53:03Z",
+ "generated": "2026-12-16T13:13:37Z",
  "file_count": 3463,
- "total_size": 419403235,
+ "total_size": 419412443,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -126,7 +126,7 @@
   {
    "path": "config/embeddium-fingerprint.json",
    "size": 427,
-   "sha256": "7c09f57c60ad6615c071363687ee9374637474df13ea4fd2e63bacf015a825c6"
+   "sha256": "a5065004834a3c78b2a9faf38354fd50248e59172ba87bc61539e72cf95143be"
   },
   {
    "path": "config/embeddium-mixins.properties",
@@ -135,8 +135,8 @@
   },
   {
    "path": "config/embeddium-options.json",
-   "size": 851,
-   "sha256": "4716253521653fe0f170b6cae8d3b6fac3218aa32d4553a62f95c168e044e760"
+   "size": 852,
+   "sha256": "487c0fff3a50fedd25ae985cbe2a57ba1797f1ce3ccb146851ac98b221613b79"
   },
   {
    "path": "config/entityculling.json",
@@ -3700,8 +3700,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1989364,
-   "sha256": "d953f8d0ae121e34b4ab45d7fc14d7ff0d7ebde3e25cd2d9770966731feea4d0"
+   "size": 1998571,
+   "sha256": "2a2950d55685ec8d93b486447d34ac3c40b9d0b4fb2827fcc83b55c6b5fff829"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
