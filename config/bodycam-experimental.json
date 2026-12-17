@@ -16,7 +16,7 @@
     "wideAngle": 0.0,
     "optics": 0.0,
     "frameRoundness": 0.0,
-    "darkening": 2.0,
+    "darkening": 0.0,
     "grain": 0.7,
     "interference": 0.65,
     "postProcessing": true,
