@@ -1,0 +1,6 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+cameraDroplets = true
+lightweightDroplets = true
+

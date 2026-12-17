@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-17T14:50:08Z",
- "file_count": 3463,
- "total_size": 419412457,
+ "generated": "2026-12-17T17:41:56Z",
+ "file_count": 3476,
+ "total_size": 419431369,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -469,6 +469,61 @@
    "sha256": "3e06d958b34147a35671284e63eeb8cb28f40007c3bc33c19ce6b877a47bc1e3"
   },
   {
+   "path": "config/sbwdroneconfig-distance-war-client.toml",
+   "size": 251,
+   "sha256": "d31e5794233f48a43df6ad8cb2ed0f56933f5c6d5cc19329899e7fa49aa95061"
+  },
+  {
+   "path": "config/sbwdroneconfig-dvt01.toml",
+   "size": 345,
+   "sha256": "0a9c9c0546cfa4b7de239401f8283d4df719173febc15a87a3fa1e224fa60da1"
+  },
+  {
+   "path": "config/sbwdroneconfig-explosion-audio.toml",
+   "size": 667,
+   "sha256": "c9157f009c3026237528a133eb250e9e2f0085cfe556b8fadbe105d2eb4003ab"
+  },
+  {
+   "path": "config/sbwdroneconfig-injury-client.toml",
+   "size": 374,
+   "sha256": "701f67b5c3f64c0e54a780750b9fa2ef2215c0f98636139e362adb2aadf8229a"
+  },
+  {
+   "path": "config/sbwdroneconfig-moisture-client.toml",
+   "size": 168,
+   "sha256": "721221d6a82838e07d689a2f24b3cd19fcff5345fbc800add252f908528c64a2"
+  },
+  {
+   "path": "config/sbwdroneconfig-osd.toml",
+   "size": 285,
+   "sha256": "de6af8439a87997ebecb076815387decaed36868fcebbf0dc0e2926cf811b293"
+  },
+  {
+   "path": "config/sbwdroneconfig-preferences.toml",
+   "size": 10561,
+   "sha256": "f7c00a761574ac34281a23be2337448e7902347dfab7b249c2706ca33e331948"
+  },
+  {
+   "path": "config/sbwdroneconfig-rubble-client.toml",
+   "size": 368,
+   "sha256": "4e0cbf3383dca6e760af11b70ec6c6aa5d55e81fa49f1e75bb7467caea9af11d"
+  },
+  {
+   "path": "config/sbwdroneconfig-sk01-client.toml",
+   "size": 285,
+   "sha256": "b5eaa9a13c243caef68606756eddb5abde564b1a2dd6f7683215076427b923f9"
+  },
+  {
+   "path": "config/sbwdroneconfig-thermal-key-v1.txt",
+   "size": 73,
+   "sha256": "164872145824bf94dc186eac7e310bbd7f6594a446b3f6c3e37541feffb1208e"
+  },
+  {
+   "path": "config/sbwdroneconfig-video-interference.toml",
+   "size": 357,
+   "sha256": "6bf9912ba21c2cd8c1e042755de36aa80b24100687809a5ab8f56024602581cc"
+  },
+  {
    "path": "config/screendeath/screendeath-client.toml",
    "size": 2326,
    "sha256": "6e86c3990f5703ec1404b3b8856b333218e6db1cb32a635ba832a55606a9737b"
@@ -530,8 +585,8 @@
   },
   {
    "path": "config/sound_physics_remastered/sound_rates.properties",
-   "size": 94672,
-   "sha256": "344b630f7c3eacd79f449ae4d27cc6b67c8d8322207dbc2bf1eeb7e908063b75"
+   "size": 96883,
+   "sha256": "1be0e304a849c7d41c918cba4579bc7f0d2cef3e07febe0402abf4b0dd5909d7"
   },
   {
    "path": "config/sound_physics_remastered/soundphysics.properties",
@@ -547,6 +602,16 @@
    "path": "config/superbwarfare-common.toml",
    "size": 468,
    "sha256": "ddd4e7a1fcf10f39e6b0cc4925bb45580f4c7463b1959a864dfc20ae9ec6d8d6"
+  },
+  {
+   "path": "config/superbwarfaredronehud-client.toml",
+   "size": 1208,
+   "sha256": "0fc518a3569f872e5c5b15ba1bd8c75afba21f6c60f73ddf8f1eb7b4d0816fef"
+  },
+  {
+   "path": "config/superbwarfaredronehud-common.toml",
+   "size": 334,
+   "sha256": "18a904a04191c23f6265de042f95ea7f95dabf03a9fd23ee49afa1546404e0cc"
   },
   {
    "path": "config/survivorsarsenal/.loot_crate_defaults_initialized",
@@ -3700,8 +3765,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 1998584,
-   "sha256": "9bcd755cb99770355bfaaebcef00b7bb229dcd219719ecb34a9ca454677966b6"
+   "size": 2000009,
+   "sha256": "7e253d9b9421c348a3f89af8ab1855156b52e8a47202e12fe661fca782a5fb14"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",

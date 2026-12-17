@@ -1,0 +1,11 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+#Range: 8 ~ 512
+renderDistance = 96
+#Range: 2 ~ 256
+lodDistance = 20
+#Draw budget only; never deletes server records.
+#Range: 0 ~ 4096
+maximumDrawnRemains = 256
+

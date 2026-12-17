@@ -1,0 +1,15 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+#Range: 32 ~ 1024
+globalExplosionParticleLimit = 384
+#Range: 0 ~ 512
+maxTemporaryRubbleParticles = 192
+#Range: 16 ~ 192
+debrisCullDistance = 96
+dust = true
+materialShards = true
+explosionSmoke = true
+#Range: 0.1 ~ 1.0
+explosionDetail = 1.0
+

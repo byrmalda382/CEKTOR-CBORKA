@@ -1,0 +1,9 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+#Drone video interference strength. Zero disables distortion; actual jamming and warnings remain unchanged.
+#Range: 0.0 ~ 1.5
+effectStrength = 1.0
+#Allow occasional short video frame holds during stronger jamming.
+frameStutters = true
+

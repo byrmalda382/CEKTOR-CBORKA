@@ -1,0 +1,9 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+#Show the shared drone camera OSD. F1 still hides it.
+visible = true
+#OSD text/layout scale; automatically fits the camera viewport.
+#Range: 0.6 ~ 1.5
+scale = 1.0
+

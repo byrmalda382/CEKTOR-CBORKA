@@ -1,0 +1,20 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+
+[explosionAudio]
+	#Explosion volume; also respects Master and Blocks. Distance explosions remain audible with a gradual falloff.
+	#Range: 0.0 ~ 2.0
+	volume = 0.9
+	#Maximum hearing distance in blocks. No chunks are loaded.
+	#Range: 16.0 ~ 2048.0
+	maxDistance = 1024.0
+	#Enable sound propagation delay from the active camera.
+	distanceDelay = true
+	#Sound propagation in blocks per second.
+	#Range: 50.0 ~ 2000.0
+	propagationSpeed = 343.0
+	#Simultaneous explosion effects; each uses at most two voices.
+	#Range: 1 ~ 16
+	maxEffects = 8
+

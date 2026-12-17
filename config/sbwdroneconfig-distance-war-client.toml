@@ -1,0 +1,7 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+#Personal Distance War Sounds gain; zero mutes this feature. Master and Ambient volume still apply.
+#Range: 0.0 ~ 1.0
+volume = 1.0
+

@@ -1,0 +1,36 @@
+#Render the Drone HUD++ OSD while using a linked Superb Warfare monitor.
+hud_enabled = true
+#Render the analog FPV post-processing effect when the server allows it.
+shader_enabled = true
+#Analog static and severe bad-link tearing strength.
+#Range: 0.0 ~ 1.0
+static_intensity = 1.0
+#Horizontal red/blue channel separation.
+#Range: 0.0 ~ 1.0
+chromatic_aberration = 1.0
+#FPV camera lens distortion.
+#Range: 0.0 ~ 0.25
+lens_distortion = 0.15
+#Dark analog scanline strength.
+#Range: 0.0 ~ 0.1
+scanline_intensity = 0.04
+#Darkening near the edge of the FPV camera.
+#Range: 0.0 ~ 0.8
+vignette_intensity = 0.6
+#How strongly real distance degrades the video link.
+#Range: 0.0 ~ 1.0
+signal_degradation = 1.0
+#Restores the rolling sync, broad tearing and heavy snow from release 1.x.
+#Range: 0.0 ~ 1.0
+legacy_interference = 0.7241379310344828
+#OSD position jitter. Zero keeps the HUD completely stable.
+#Range: 0.0 ~ 1.0
+hud_jitter = 0.0
+#Scale of the FPV OSD.
+#Range: 0.75 ~ 1.5
+hud_scale = 0.9951923076923077
+#Show real Minecraft X/Z coordinates in the OSD.
+show_coords = true
+#Show explicitly labelled simulated voltage, current and consumed capacity.
+show_simulated_power = true
+

@@ -1,0 +1,11 @@
+#Drone Warfare configuration schema version. Managed by migrations; do not edit.
+#Range: > 0
+_configVersion = 1
+showMedicalHud = true
+#Red hit indication strength; zero disables the visual effect, not server rules.
+#Range: 0.0 ~ 1.0
+effectStrength = 0.45
+#Medical audio gain, also respects the game's volume controls.
+#Range: 0.0 ~ 1.0
+medicalAudioVolume = 0.35
+

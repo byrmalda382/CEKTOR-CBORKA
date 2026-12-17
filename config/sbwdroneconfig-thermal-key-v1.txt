@@ -1,0 +1,1 @@
+thermal-key-v1: checked; later custom bindings and Unbound are preserved
