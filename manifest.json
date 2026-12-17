@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-17T20:33:28Z",
+ "generated": "2026-12-17T21:01:37Z",
  "file_count": 3477,
- "total_size": 419439216,
+ "total_size": 419439217,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -65,8 +65,8 @@
   },
   {
    "path": "config/bodycam-experimental.json",
-   "size": 1641,
-   "sha256": "51584be846a3249803c6a45745aabba47a2282b872df9b04a555afb463e896af"
+   "size": 1642,
+   "sha256": "9db515ece3c9ff60ee9c61c73a76aedfb6b4976df79757fe5bbd7194d81beb0e"
   },
   {
    "path": "config/bodycam-tacz-mounts.json",

@@ -19,7 +19,7 @@
     "darkening": 0.0,
     "grain": 0.7,
     "interference": 0.65,
-    "postProcessing": true,
+    "postProcessing": false,
     "recordingOverlay": false,
     "overlayLeft": false,
     "overlayDate": false,
