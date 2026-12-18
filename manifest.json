@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-17T21:01:37Z",
+ "generated": "2026-12-18T08:12:34Z",
  "file_count": 3477,
- "total_size": 419439217,
+ "total_size": 419439221,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -415,8 +415,8 @@
   },
   {
    "path": "config/oculus.properties",
-   "size": 287,
-   "sha256": "a1c1e6d627988fdd59fb93a827d2c1e16955607096d966333ff98e814fec5f80"
+   "size": 288,
+   "sha256": "eef975a71f850319e4f5160aae7cf107892770cfa02c6c9e3afb4b09ce5a96f5"
   },
   {
    "path": "config/particle_core_config.toml",
@@ -1040,13 +1040,13 @@
   },
   {
    "path": "config/warfareclasses/kits/team2_assault_2.nbt",
-   "size": 956,
-   "sha256": "d6226fd994d42b57ac15fc1b19484398f3e0941e2e14d39dfd3a674d6ee3bb0c"
+   "size": 953,
+   "sha256": "e61a6ec90afebe64389f3330f0f0c88a370339919b98b2a26e8df579ef977fcf"
   },
   {
    "path": "config/warfareclasses/kits/team2_assault_3.nbt",
-   "size": 949,
-   "sha256": "45459a2ee6374a1a9e029128c63d896a783788d158159d727e904a2c6b78ed6a"
+   "size": 955,
+   "sha256": "c15321538b9e58fb99d5bf4ddb2dca6704bbebb40ad861042aab6a197be08148"
   },
   {
    "path": "config/warfareclasses/kits/team2_grenadier.nbt",
