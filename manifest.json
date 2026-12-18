@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-18T08:12:34Z",
+ "generated": "2026-12-18T08:33:06Z",
  "file_count": 3477,
- "total_size": 419439221,
+ "total_size": 419439141,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -1065,13 +1065,13 @@
   },
   {
    "path": "config/warfareclasses/kits/team2_scout.nbt",
-   "size": 968,
-   "sha256": "4722782d77ad0bc1f2507f573c17cb5488cc364ab93472d9cbe3e7cb7b5fa4c9"
+   "size": 1006,
+   "sha256": "16a4a54236c1b4f77ba6aa80e06e59762e4ac9c843cfd88e8594ef77c22e7445"
   },
   {
    "path": "config/warfareclasses/kits/team2_volunteer.nbt",
-   "size": 1020,
-   "sha256": "48c2e8d7161641b3d4f7c2d08d6e10d5ed26d78acb785dfc6f51335bbbb176cf"
+   "size": 938,
+   "sha256": "52d8f78a1aee97e3e36c93c95d240d66ae1f1800650d615be6a38f2abc294d66"
   },
   {
    "path": "config/wrbcapturepoint-client.toml",
@@ -3770,8 +3770,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 2007234,
-   "sha256": "d23b0d5a3aadda04f690a6c5064a3455a52edac189619ccfb7763b33db3c55ab"
+   "size": 2007198,
+   "sha256": "9d0707a20d0c632388a7aa961f45fc06d61b4ef29363f58594dc8e04907888a4"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
