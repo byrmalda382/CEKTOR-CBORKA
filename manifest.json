@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-18T13:18:20Z",
+ "generated": "2026-12-18T19:37:46Z",
  "file_count": 3479,
- "total_size": 424202445,
+ "total_size": 424832095,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3520,8 +3520,8 @@
   },
   {
    "path": "mods/cektorfpvdrones-0.1.0.jar",
-   "size": 109997,
-   "sha256": "d750d4e2a5120cbcd7cbdca70211620c86a86d327a3fc5b21d2d27b66767cc2a"
+   "size": 739153,
+   "sha256": "fd0db68d2066cd12fca205719cf6b72c18c575d3ce1abf75f1d24cbe3037caca"
   },
   {
    "path": "mods/cloth-config-11.1.136-forge.jar",
@@ -3775,8 +3775,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 2011311,
-   "sha256": "f5ed2c50455d13e4c63b651eb9c812c0b6f50096dbf2e0416ef7f1d1e72b35ff"
+   "size": 2011805,
+   "sha256": "232e1359d9df3811c10ed27e52ea598d1cdb5ed9c9cd22da4c8960754146d345"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
