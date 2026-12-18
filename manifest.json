@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-18T10:18:12Z",
- "file_count": 3478,
- "total_size": 424092355,
+ "generated": "2026-12-18T12:01:19Z",
+ "file_count": 3479,
+ "total_size": 424175981,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -585,8 +585,8 @@
   },
   {
    "path": "config/sound_physics_remastered/sound_rates.properties",
-   "size": 96883,
-   "sha256": "1be0e304a849c7d41c918cba4579bc7f0d2cef3e07febe0402abf4b0dd5909d7"
+   "size": 96976,
+   "sha256": "f8f5f56b714b8b3acf82701faa7d2e581ff58d3d8fd7ec6fec6fb636a91bc4c1"
   },
   {
    "path": "config/sound_physics_remastered/soundphysics.properties",
@@ -3517,6 +3517,11 @@
    "path": "mods/brimm-3.0.1.jar",
    "size": 9503462,
    "sha256": "4334f0945b87b096f740abff59e759da98a0170483c16c5255378964b5483699"
+  },
+  {
+   "path": "mods/cektorfpvdrones-0.1.0.jar",
+   "size": 83533,
+   "sha256": "5b62db1307c6ef1dde18b52bd0edb6d08630973af7667cd96e82c5287c98d934"
   },
   {
    "path": "mods/cloth-config-11.1.136-forge.jar",
