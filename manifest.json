@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-21T14:18:35Z",
- "file_count": 3479,
- "total_size": 424941516,
+ "generated": "2026-12-21T14:31:25Z",
+ "file_count": 3477,
+ "total_size": 424978080,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3389,11 +3389,6 @@
    "sha256": "3e3da4845c0a857b5c05ed10f28f128e9599a13bd500e04aaa6892927e693a25"
   },
   {
-   "path": "mods/.index/tacz-suppressing.pw.toml",
-   "size": 616,
-   "sha256": "ad2263f96d63e90e2db306766c8b902f4e791bb322e66d90d9e6249675cdd3c1"
-  },
-  {
    "path": "mods/.index/tacz-tracers-and-flash.pw.toml",
    "size": 602,
    "sha256": "c86dd70074932cbe5d9293a04f87dd4b777854b397299231528d86a2f3ab8d00"
@@ -3482,11 +3477,6 @@
    "path": "mods/WRB-Armor-Forge-1.20.1-0.6.1.jar",
    "size": 972879,
    "sha256": "b7fecf2be719e539fe9d0ac313eb37311ff80694028caed211deb7cee0aa0460"
-  },
-  {
-   "path": "mods/[TACZ] Supressing-1.0.jar",
-   "size": 16101,
-   "sha256": "e9e8a6e783c4952b935b3c39a4e33992e8804f572401811b814976e660733193"
   },
   {
    "path": "mods/alternate_current-mc1.20-1.7.0.jar",
@@ -3775,8 +3765,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 2014970,
-   "sha256": "674a28fd0979a91a9699a2cac4f669755d2729147f85689b355469e44694e44e"
+   "size": 2068251,
+   "sha256": "c26c7e270d1dae093cacf0a597ed110503e4e69f9b400c8abdc9467d34189de2"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
