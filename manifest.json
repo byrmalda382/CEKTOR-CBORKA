@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-20T19:53:40Z",
+ "generated": "2026-12-21T14:18:35Z",
  "file_count": 3479,
- "total_size": 425020694,
+ "total_size": 424941516,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -3520,8 +3520,8 @@
   },
   {
    "path": "mods/cektorfpvdrones-0.1.0.jar",
-   "size": 924587,
-   "sha256": "f2380881dc47a73fbe1677b64f54e127f7caa3ce82dfed9e67987eb6db9c58c1"
+   "size": 845409,
+   "sha256": "973c7b2b11170b8da3cdb7a0651196030df3382c1c4ab11b3f82f50d0f4742d5"
   },
   {
    "path": "mods/cloth-config-11.1.136-forge.jar",
