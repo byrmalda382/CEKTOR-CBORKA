@@ -4,9 +4,9 @@
  "repo": "https://github.com/byrmalda382/CEKTOR-CBORKA",
  "branch": "main",
  "base_url": "https://raw.githubusercontent.com/byrmalda382/CEKTOR-CBORKA/main/",
- "generated": "2026-12-26T21:00:47Z",
- "file_count": 3477,
- "total_size": 425586512,
+ "generated": "2026-12-26T21:04:06Z",
+ "file_count": 3479,
+ "total_size": 425588405,
  "dirs": [
   "mods",
   "resourcepacks",
@@ -1015,6 +1015,11 @@
   },
   {
    "path": "config/warfareclasses/kits/team1_operator.nbt",
+   "size": 901,
+   "sha256": "6eb8776d81ac866ea075695bcaa9b42f33c48ac9a89cbfc5c49c0e444bada2c3"
+  },
+  {
+   "path": "config/warfareclasses/kits/team1_operator.nbt.bak",
    "size": 876,
    "sha256": "0b83f90c4651251ccc09660ee4f0473799bcf5f31a697f09675cb9b566e3ed09"
   },
@@ -1060,6 +1065,11 @@
   },
   {
    "path": "config/warfareclasses/kits/team2_operator.nbt",
+   "size": 983,
+   "sha256": "8b0032a94ac453eb84a8dcbfb8528f3085b32f72c76eda42a43d0e7f47580ea4"
+  },
+  {
+   "path": "config/warfareclasses/kits/team2_operator.nbt.bak",
    "size": 957,
    "sha256": "82b966aca47deb70910da2f47fe3e14bad5ca87987f49aeb47d940258f2a8152"
   },
@@ -3765,8 +3775,8 @@
   },
   {
    "path": "mods/warfareclasses-0.2.0.jar",
-   "size": 2681277,
-   "sha256": "8fd937cf0cd85e5bc83c166493bf34704b59e23497a60002f9af45cbf5ac5c0c"
+   "size": 2681286,
+   "sha256": "543d2d7a0015134f17c8a8a6d2f5575f4b0f6a808e9d039c1bb4bd90e29ab01d"
   },
   {
    "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
